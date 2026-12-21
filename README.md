@@ -4,7 +4,7 @@ This script makes a Bambu Lab P2S play Carol of the Bells with its own motors. T
 
 Watch the Short: https://youtube.com/shorts/nmoE3T2kM8A
 
-Full song: VIDEO_LINK_TBD
+Full song: https://youtu.be/adz2--0OCw8
 
 Made by the YouTube channel Mostly Automated. This project is not connected to Bambu Lab.
 
