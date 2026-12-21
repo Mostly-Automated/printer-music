@@ -78,17 +78,18 @@ The script reads the stock P2S end G-code from your own copy of Bambu Studio and
 
 ### 4. Make a separate printer preset
 
-1. In Bambu Studio, choose the Bambu Lab P2S 0.4 nozzle printer and open its settings.
-2. Go to the Machine G-code tab and find Machine end G-code.
-3. Delete what is there and paste in the whole file you just made.
-4. Save it as a new preset with its own name, for example `P2S Carol melody`. Don't save over your normal preset, or every print will sing.
+1. In Bambu Studio, choose the Bambu Lab P2S with the 0.4 nozzle. Point at the picture of the printer at the top left and click the small pencil that appears on it. The gear above it opens a different window.
+2. Go to the Machine gcode tab and find Machine end G-code.
+3. Click in that box, select everything in it and paste in the whole file you just made.
+4. Click the save icon next to the preset name. Keep User Preset selected and give it a new name, for example `P2S Carol melody`. Don't save over your normal preset, or every print will sing.
+5. Look at the build plate shown next to the printer. Saving the new preset can switch it to a different plate. Set it back to the plate you really use, because the bed temperature depends on it.
 
 Bambu Studio updates can change the stock end G-code. After an update, make the file and the preset again.
 
 ### 5. Slice and check
 
 1. Choose your new preset and put one small part on plate 1. It must be 20 mm tall or less.
-2. Slice it and export the plate as a sliced file (`.gcode.3mf`).
+2. Slice it, then choose File, Export, Export plate sliced file. That saves a `.gcode.3mf` file.
 3. Check the file, using its real name:
 
 ```sh
@@ -147,6 +148,7 @@ Long notes are long strokes, short notes are short strokes, and the head stops f
 - All 16 voices have been played live on one P2S by sending the moves directly to the printer. That sending code is not part of this project.
 - The melody has played from a print's end G-code once, on 2026-12-21.
 - Harmony, tenor, bass and the quartet sequence have not yet been run from end G-code. Neither have the other 12 voices.
+- The quick start has been followed by hand for the melody in Bambu Studio 2.9.2 on macOS, from the pasted G-code to the `OK` from `check`. That file was not printed.
 - This trimmed public version has not driven a printer itself. Its moves were compared with the version that did, and they are identical.
 
 To run the offline tests:
