@@ -8,6 +8,8 @@ Full song: https://youtu.be/adz2--0OCw8
 
 Made by the YouTube channel Mostly Automated. This project is not connected to Bambu Lab.
 
+Why Python? The script writes the G-code for you. There is no ready-made G-code file here because the song has to be added to the end G-code from your own copy of Bambu Studio, and that changes when Bambu updates it.
+
 ## Safety first
 
 - Use this only on a P2S with the 0.4 mm nozzle. Do not use it on any other printer. The positions and the bed drop are only right for the P2S.
