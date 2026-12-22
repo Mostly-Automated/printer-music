@@ -6,6 +6,8 @@ Watch the Short: https://youtube.com/shorts/nmoE3T2kM8A
 
 Full song: https://youtu.be/adz2--0OCw8
 
+Don't want to run a script? A ready-to-print version is on MakerWorld (P2S only): https://makerworld.com/en/models/3881661-carol-of-the-bells-plaque-that-plays-on-your-p2s Download `carol-of-the-bells-with-music.zip` from that page and print from it. The one-click print profiles there may not play the music.
+
 Made by the YouTube channel Mostly Automated. This project is not connected to Bambu Lab.
 
 Why Python? The script writes the G-code for you. There is no ready-made G-code file here because the song has to be added to the end G-code from your own copy of Bambu Studio, and that changes when Bambu updates it.
