@@ -6,6 +6,8 @@ Watch the Short: https://youtube.com/shorts/nmoE3T2kM8A
 
 Full song: https://youtu.be/adz2--0OCw8
 
+Featured on Hackaday: https://hackaday.com/2026/12/24/3d-printer-music-just-in-time-for-the-holidays/
+
 Don't want to run a script? A ready-to-print version is on MakerWorld (P2S only): https://makerworld.com/en/models/3881661-carol-of-the-bells-plaque-that-plays-on-your-p2s Download `carol-of-the-bells-with-music.zip` from that page and print from it. The one-click print profiles there may not play the music.
 
 Made by the YouTube channel Mostly Automated. This project is not connected to Bambu Lab.
