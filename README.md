@@ -12,6 +12,8 @@ Don't want to run a script? A ready-to-print version is on MakerWorld (P2S only)
 
 Made by the YouTube channel Mostly Automated. This project is not connected to Bambu Lab.
 
+This script is free. If you enjoy it, [tips are welcome](https://mostly-automated-shop.fourthwall.com/pages/support).
+
 Why Python? The script writes the G-code for you. There is no ready-made G-code file here because the song has to be added to the end G-code from your own copy of Bambu Studio, and that changes when Bambu updates it.
 
 ## Safety first
